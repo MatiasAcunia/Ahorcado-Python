@@ -1,14 +1,10 @@
-# Ahorcado-Python
+# Ahorcado en Python
 
-## 1. Descripción del proyecto
+Juego de consola desarrollado en Python que combina la lógica del ahorcado con un sistema de usuarios, autenticación, puntuaciones y persistencia de datos mediante JSON.
 
-Proyecto UTEC.
+Los jugadores pueden registrarse, iniciar sesión, disputar partidas y acumular puntos en un ranking. Proyecto académico grupal de UTEC.
 
-Juego de ahorcado desarrollado en Python, interactivo a través de consola. El objetivo es adivinar una palabra antes de llegar a los 6 errores.
-
-También cuenta con un sistema de jugadores, donde cada uno puede registrarse, iniciar sesión, jugar partidas y acumular puntos para aparecer en el ranking.
-
-## 2. Funcionalidades
+## Funcionalidades
 
 - En 'wordlist.txt' se encuentran las palabras.
 - Las letras ingresadas se validan si se corresponden a la palabra dada o no.
@@ -32,14 +28,14 @@ También agregamos un sistema de jugadores:
 - Hay un ranking que muestra a los jugadores ordenados por puntos.
 - Los datos quedan guardados aunque se cierre el programa.
 
-## 3. Tecnologías utilizadas
+## Tecnologías
 
 - Python 3.
 - Biblioteca estándar de Python.
 - JSON para guardar los jugadores.
 - Sin dependencias externas.
 
-## 4. Estructura del proyecto
+## Estructura
 
 - main.py: ejecución e interacción con el usuario.
 - game.py: clases y lógica del juego.
@@ -48,7 +44,7 @@ También agregamos un sistema de jugadores:
 - wordlist.txt: palabras y frases disponibles.
 - players.json: archivo donde se guardan los jugadores. Se genera automáticamente.
 
-## 5. Instalación y ejecución
+## Instalación y ejecución
 
 Requisito: tener Python 3 instalado.
 
@@ -86,7 +82,7 @@ Al ejecutar el programa aparece un menú con las siguientes opciones:
 
 Primero hay que registrarse o iniciar sesión con una cuenta existente. Después ya se puede jugar normalmente.
 
-## 6. Reglas del juego
+## Reglas del juego
 
 - Se necesita iniciar sesión para jugar.
 - Se ingresa una letra por turno.
@@ -113,7 +109,7 @@ La fórmula que usamos es:
 
 Al finalizar una partida también se puede elegir si jugar otra o volver al menú.
 
-## 7. Integrantes
+## Integrantes
 
 - Avril Cabrera.
 - Matías Acuña.
